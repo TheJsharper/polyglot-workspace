@@ -1,12 +1,11 @@
-# rustfmt is DISABLED for this project — it cannot support the
-# one-blank-line-between-every-code-line style.
+# rustfmt configuration — stable channel only
 #
-# These settings are the most permissive rustfmt allows,
-# but they will still not insert blank lines between statements.
-# Use VS Code's Shift+Alt+F at your own risk — it will remove blank lines.
+# NOTE: blank_lines_upper_bound / blank_lines_lower_bound
+# are nightly-only and will produce warnings on stable.
+# If you want the one-blank-line-between-statements style,
+# use Shift+Alt+F at your own risk — rustfmt will collapse
+# extra blank lines.
 
-blank_lines_upper_bound = 3
-blank_lines_lower_bound = 0
 max_width = 100
 tab_spaces = 4
 edition = "2024"

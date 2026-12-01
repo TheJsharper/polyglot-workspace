@@ -1,7 +1,6 @@
 #[derive(Debug, PartialEq, Clone, Copy)]
 pub struct Matrix(pub f32, pub f32, pub f32, pub f32);
 
-
 pub fn reverse(pair: (i32, bool)) -> (bool, i32) {
     (pair.1, pair.0)
 }
