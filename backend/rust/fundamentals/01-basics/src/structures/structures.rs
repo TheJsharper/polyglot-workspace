@@ -50,4 +50,24 @@ pub fn print_rectangle(rectangle: &Rectangle) -> String {
     )
 }
 
+pub fn rect_area(rectangle: &Rectangle) -> i32 {
+    let Rectangle {
+        top_left: Point { x: x1, y: y1 },
+        bottom_right: Point { x: x2, y: y2 },
+    } = rectangle;
+
+    (x2 - x1).abs() * (y2 - y1).abs()
+}
+
+pub fn square(top_left: Point, size: f32) -> Rectangle {
+    let size = size as i32;
+    Rectangle {
+        top_left,
+        bottom_right: Point {
+            x: top_left.x + size,
+            y: top_left.y + size,
+        },
+    }
+}
+
 
