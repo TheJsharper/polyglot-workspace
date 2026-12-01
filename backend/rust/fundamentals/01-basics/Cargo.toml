@@ -12,3 +12,7 @@ path ="tests/tuples/tuples_test.rs"
 [[test]]
 name = "array_slices_test"
 path = "tests/arrays_slices/array_slices_test.rs"
+
+[[test]]
+name="structures_test"
+path="tests/structures/structures_test.rs"
