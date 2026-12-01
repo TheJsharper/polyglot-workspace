@@ -310,6 +310,68 @@ Taking `&Point` instead of `Point` means the caller **keeps ownership** — the 
 
 ---
 
+### test_rect_area
+
+```rust
+let top_left = create_point(1, 2);
+let bottom_right = create_point(4, 6);
+let rectangle = create_rectangle(top_left, bottom_right);
+let area = rect_area(&rectangle);
+assert_eq!(area, 12);
+```
+
+Calculates the area of a rectangle using nested struct destructuring:
+
+```rust
+let Rectangle {
+    top_left: Point { x: x1, y: y1 },
+    bottom_right: Point { x: x2, y: y2 },
+} = rectangle;
+(x2 - x1).abs() * (y2 - y1).abs()
+```
+
+With the test values: `(4 - 1).abs() * (6 - 2).abs() = 3 * 4 = 12`. The `.abs()` ensures the area is positive regardless of which corner has larger coordinates.
+
+### test_square
+
+```rust
+let top_left = create_point(1, 2);
+let size = 3.0;
+let rectangle = square(top_left, size);
+assert_eq!(rectangle.top_left.x, 1);
+assert_eq!(rectangle.top_left.y, 2);
+assert_eq!(rectangle.bottom_right.x, 4);
+assert_eq!(rectangle.bottom_right.y, 5);
+```
+
+Creates a square by casting `f32` size to `i32` and adding it to both coordinates: `bottom_right.x = top_left.x + size`, `bottom_right.y = top_left.y + size`. The function signature is `fn square(top_left: Point, size: f32) -> Rectangle`. With size 3.0: bottom_right = (1+3, 2+3) = (4, 5).
+
+### test_square_area
+
+```rust
+let top_left = create_point(1, 2);
+let size = 3.0;
+let rectangle = square(top_left, size);
+let area = rect_area(&rectangle);
+assert_eq!(area, 9);
+```
+
+Combines `square` and `rect_area`: a 3x3 square has area 9. Demonstrates function composition — the output of `square` feeds directly into `rect_area`.
+
+### test_square_print
+
+```rust
+let top_left = create_point(1, 2);
+let size = 3.0;
+let rectangle = square(top_left, size);
+let rectangle_str = print_rectangle(&rectangle);
+assert_eq!(rectangle_str, "Rectangle { top_left: Point { x: 1, y: 2 }, bottom_right: Point { x: 4, y: 5 } }");
+```
+
+Verifies that a square created via `square()` prints correctly through `print_rectangle`. Confirms the `bottom_right` coordinates match the square calculation.
+
+---
+
 ## Rust concepts demonstrated
 
 | Concept | Where |
@@ -328,9 +390,13 @@ Taking `&Point` instead of `Point` means the caller **keeps ownership** — the 
 | Borrowed parameters `&T` for read-only | All `print_*` functions |
 | `String` to `&str` comparison via `PartialEq` | `assert_eq!(person.name, "Alice")` |
 | Move vs Copy semantics | `Point` is `Copy` so passing it doesn't consume it |
+| Nested pattern destructuring | `rect_area` — destructures Rectangle containing Points |
+| `.abs()` for unsigned arithmetic | `rect_area` — area is always positive |
+| `f32` to `i32` casting | `square` — `size as i32` |
+| Function composition | `square_area`, `square_print` — chaining outputs |
 
 ---
 
-## 8 tests — all passing
+## 12 tests — all passing
 
-Tests cover: struct creation (named and tuple structs), field access (direct and nested), and formatted string output for all four struct types.
+Tests cover: struct creation (named and tuple structs), field access (direct and nested), formatted string output for all four struct types, rectangle area calculation with nested destructuring, square construction from a corner point and size, and the composition of square + area/print functions.
