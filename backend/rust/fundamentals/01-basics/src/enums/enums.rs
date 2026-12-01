@@ -18,6 +18,13 @@ pub enum WebEvent {
     Load,
     Resize,
 }
+pub enum VeryVerboseEnumOfThingsToDoWithNumbers {
+    Add,
+    Subtract,
+}
+
+// Creates a type alias
+pub type Operations = VeryVerboseEnumOfThingsToDoWithNumbers;
 pub fn print_color(color: &Color) -> String {
     match color {
         Color::Red => "Red".to_string(),
@@ -41,5 +48,25 @@ pub fn print_web_event(event: &WebEvent) -> String {
         WebEvent::KeyPress(c) => format!("KeyPress({})", c),
         WebEvent::Load => "Load".to_string(),
         WebEvent::Resize => "Resize".to_string(),
+    }
+}
+pub fn print_operation(op: &Operations) -> String {
+    match op {
+        Operations::Add => "Add".to_string(),
+        Operations::Subtract => "Subtract".to_string(),
+    }
+}
+
+pub fn print_very_verbose_enum(op: &VeryVerboseEnumOfThingsToDoWithNumbers) -> String {
+    match op {
+        VeryVerboseEnumOfThingsToDoWithNumbers::Add => "Add".to_string(),
+        VeryVerboseEnumOfThingsToDoWithNumbers::Subtract => "Subtract".to_string(),
+    }
+}
+
+pub fn print_operations(op: &Operations) -> String {
+    match op {
+        Operations::Add => "Add".to_string(),
+        Operations::Subtract => "Subtract".to_string(),
     }
 }

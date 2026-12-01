@@ -55,3 +55,19 @@ fn test_print_web_event_click_with_different_coordinates() {
 fn test_print_web_event_key_press_with_different_character() {
     assert_eq!(print_web_event(&WebEvent::KeyPress('b')), "KeyPress(b)");
 }
+
+#[test]
+fn test_print_operation() {
+    assert_eq!(print_operation(&Operations::Add), "Add");
+    assert_eq!(print_operation(&Operations::Subtract), "Subtract");
+}
+#[test]
+fn test_print_very_verbose_enum() {
+    assert_eq!(print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Add), "Add");
+    assert_eq!(print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Subtract), "Subtract");
+}
+#[test]
+fn test_print_operations() {
+    assert_eq!(print_operations(&Operations::Add), "Add");
+    assert_eq!(print_operations(&Operations::Subtract), "Subtract");
+}
