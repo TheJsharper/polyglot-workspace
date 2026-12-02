@@ -20,3 +20,7 @@ path="tests/structures/structures_test.rs"
 [[test]]
 name="enums_test"
 path="tests/enums/enums_test.rs"
+
+[[test]]
+name="castings_test"
+path="tests/types/castings_test.rs"

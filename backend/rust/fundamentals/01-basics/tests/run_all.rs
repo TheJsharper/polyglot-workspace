@@ -4,3 +4,5 @@ mod tuples_test;
 mod enums_test;
 #[path = "structures/structures_test.rs"]
 mod structures_test;
+#[path = "types/castings_test.rs"]
+mod castings_test;

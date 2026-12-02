@@ -2,3 +2,4 @@ pub mod arrays_slices;
 pub mod tuples;
 pub mod structures;
 pub mod enums;
+pub mod types;
