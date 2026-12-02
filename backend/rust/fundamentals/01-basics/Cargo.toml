@@ -24,3 +24,11 @@ path="tests/enums/enums_test.rs"
 [[test]]
 name="castings_test"
 path="tests/types/castings_test.rs"
+
+[[test]]
+name="conversions_test"
+path="tests/types/conversions_test.rs"
+
+[[test]]
+name="complex_conversions_test"
+path="tests/types/complex_conversions_test.rs"
