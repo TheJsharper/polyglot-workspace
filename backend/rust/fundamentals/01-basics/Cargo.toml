@@ -32,3 +32,7 @@ path="tests/types/conversions_test.rs"
 [[test]]
 name="complex_conversions_test"
 path="tests/types/complex_conversions_test.rs"
+
+[[test]]
+name="into_conversions_test"
+path="tests/types/into_conversions_test.rs"
