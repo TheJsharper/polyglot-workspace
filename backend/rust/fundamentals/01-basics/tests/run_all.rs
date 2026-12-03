@@ -28,3 +28,10 @@ mod expressions_test;
 
 #[path = "control_flows/if_else_test.rs"]
 mod if_else_test;
+
+#[path = "control_flows/loops_test.rs"]
+mod loops_test;
+#[path = "control_flows/while_loops_test.rs"]
+mod while_loops_test;
+#[path = "control_flows/for_loops_test.rs"]
+mod for_loops_test;

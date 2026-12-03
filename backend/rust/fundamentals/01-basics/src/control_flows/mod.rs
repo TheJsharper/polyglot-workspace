@@ -1,6 +1,7 @@
 pub mod if_else;
 pub mod loops;
 pub mod while_loops;
+pub mod for_loops;
 
 pub use if_else::*;
 pub use loops::{
@@ -11,3 +12,4 @@ pub use loops::{
     get_sum, get_sum_from_array, get_sum_from_array_loop,
 };
 pub use while_loops::*;
+pub use for_loops::*;
