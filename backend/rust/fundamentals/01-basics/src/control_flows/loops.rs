@@ -8,6 +8,56 @@ pub fn example_loop() {
     }
 }
 
+pub fn example_loop_returning_value() -> i32 {
+    let mut counter = 0;
+
+    let result = loop {
+        counter += 1;
+
+        if counter == 10 {
+            break counter * 2;
+        }
+    };
+
+    result
+}
+
+pub fn example_nested_labeled_loops() {
+    nested_labeled_loops(|message| println!("{message}"));
+}
+
+fn nested_labeled_loops(mut emit: impl FnMut(&'static str)) {
+    'outer: loop {
+        emit("Entered the outer loop");
+
+        loop {
+            emit("Entered the inner loop");
+            break 'outer;
+        }
+    }
+
+    emit("Exited the outer loop");
+}
+
+#[cfg(test)]
+mod tests {
+    use super::nested_labeled_loops;
+
+    #[test]
+    fn nested_labeled_loops_exit_the_outer_loop() {
+        let mut messages = Vec::new();
+        nested_labeled_loops(|message| messages.push(message));
+        assert_eq!(
+            messages,
+            [
+                "Entered the outer loop",
+                "Entered the inner loop",
+                "Exited the outer loop",
+            ]
+        );
+    }
+}
+
 pub fn get_sum(n: i32) -> i32 {
     let mut sum = 0;
     let mut i = 1;

@@ -6,6 +6,17 @@ fn test_example_loop_completes() {
 }
 
 #[test]
+fn test_example_loop_returning_value() {
+    assert_eq!(loops::example_loop_returning_value(), 20);
+    assert_eq!(basics::control_flows::example_loop_returning_value(), 20);
+}
+
+#[test]
+fn test_example_nested_labeled_loops_completes() {
+    loops::example_nested_labeled_loops();
+}
+
+#[test]
 fn test_get_max() {
     assert_eq!(loops::get_max(5), 5);
     assert_eq!(loops::get_max(1), 1);

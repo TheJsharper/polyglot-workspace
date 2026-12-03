@@ -13,6 +13,8 @@ cargo test --package basics --test loops_test
 | Test | What it verifies |
 | --- | --- |
 | `test_example_loop_completes` | Calls the example loop and passes if it returns without panicking; it does not inspect the internal counter. |
+| `test_example_loop_returning_value` | Checks that the loop breaks with `20` when the counter reaches `10`, through both the loop module and the parent re-export. |
+| `test_example_nested_labeled_loops_completes` | Calls the public nested-loop example and verifies that it returns without panicking. A unit test in `loops.rs` also checks the exact order of the three messages and confirms the labeled break exits the outer loop. |
 | `test_get_max` | The maximum for `5` is `5`; `1` and `0` both return the initial value `1`. |
 | `test_get_min` | The minimum for `5`, `1`, and `0` is `1`, including the current initial-value behavior for an empty range. |
 | `test_get_sum` | The sum from `1` through `5` is `15`; zero and negative limits yield `0`. |
