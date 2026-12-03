@@ -73,3 +73,7 @@ path="tests/control_flows/for_loops_test.rs"
 [[test]]
 name="match_expressions_test"
 path="tests/control_flows/match_expressions_test.rs"
+
+[[test]]
+name="functions_test"
+path="tests/functions/functions_test.rs"
