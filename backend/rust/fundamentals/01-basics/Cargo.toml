@@ -61,3 +61,7 @@ path="tests/control_flows/if_else_test.rs"
 [[test]]
 name="loops_test"
 path="tests/control_flows/loops_test.rs"
+
+[[test]]
+name="while_loops_test"
+path="tests/control_flows/while_loops_test.rs"
