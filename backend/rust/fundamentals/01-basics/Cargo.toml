@@ -40,3 +40,7 @@ path="tests/types/into_conversions_test.rs"
 [[test]]
 name="try_from_conversions_test"
 path="tests/types/try_from_conversions_test.rs"
+
+[[test]]
+name="to_string_conversions_test"
+path="tests/types/to_string_conversions_test.rs"
