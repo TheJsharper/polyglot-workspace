@@ -69,3 +69,7 @@ path="tests/control_flows/while_loops_test.rs"
 [[test]]
 name="for_loops_test"
 path="tests/control_flows/for_loops_test.rs"
+
+[[test]]
+name="match_expressions_test"
+path="tests/control_flows/match_expressions_test.rs"

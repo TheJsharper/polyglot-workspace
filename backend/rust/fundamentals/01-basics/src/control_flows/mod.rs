@@ -2,6 +2,7 @@ pub mod if_else;
 pub mod loops;
 pub mod while_loops;
 pub mod for_loops;
+pub mod match_expressions;
 
 pub use if_else::*;
 pub use loops::{
@@ -13,3 +14,4 @@ pub use loops::{
 };
 pub use while_loops::*;
 pub use for_loops::*;
+pub use match_expressions::*;
