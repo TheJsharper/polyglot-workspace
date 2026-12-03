@@ -77,3 +77,7 @@ path="tests/control_flows/match_expressions_test.rs"
 [[test]]
 name="functions_test"
 path="tests/functions/functions_test.rs"
+
+[[test]]
+name="methods_test"
+path="tests/functions/methods_test.rs"
