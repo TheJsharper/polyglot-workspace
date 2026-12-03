@@ -4,21 +4,24 @@ mod array_slices_test;
 mod basics_test;
 #[path = "types/castings_test.rs"]
 mod castings_test;
-#[path = "enums/enums_test.rs"]
-mod enums_test;
-#[path = "structures/structures_test.rs"]
-mod structures_test;
-#[path = "tuples/tuples_test.rs"]
-mod tuples_test;
 #[path = "types/complex_conversions_test.rs"]
 mod complex_conversions_test;
 #[path = "types/conversions_test.rs"]
 mod conversions_test;
-#[path = "types/into_conversions_test.rs"]
-mod into_conversions_test;
+#[path = "enums/enums_test.rs"]
+mod enums_test;
 #[path = "types/from_string_conversions_test.rs"]
 mod from_string_conversions_test;
+#[path = "types/into_conversions_test.rs"]
+mod into_conversions_test;
+#[path = "structures/structures_test.rs"]
+mod structures_test;
 #[path = "types/to_string_conversions_test.rs"]
 mod to_string_conversions_test;
 #[path = "types/try_from_conversions_test.rs"]
 mod try_from_conversions_test;
+#[path = "tuples/tuples_test.rs"]
+mod tuples_test;
+
+#[path = "expressions/expressions_test.rs"]
+mod expressions_test;

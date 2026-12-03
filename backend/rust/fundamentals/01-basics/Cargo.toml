@@ -48,3 +48,7 @@ path="tests/types/to_string_conversions_test.rs"
 [[test]]
 name="from_string_conversions_test"
 path="tests/types/from_string_conversions_test.rs"
+
+[[test]]
+name="expressions_test"
+path="tests/expressions/expressions_test.rs"
