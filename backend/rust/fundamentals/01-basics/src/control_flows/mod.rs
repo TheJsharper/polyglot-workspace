@@ -1,0 +1,11 @@
+pub mod if_else;
+pub mod loops;
+
+pub use if_else::*;
+pub use loops::{
+    example_loop, get_average, get_average_from_array, get_count, get_even_count,
+    get_even_count_from_array, get_max_from_array, get_max_from_array_loop, get_min_from_array,
+    get_min_from_array_loop, get_odd_count, get_odd_count_from_array, get_product,
+    get_product_from_array, get_product_from_array_loop, get_sum, get_sum_from_array,
+    get_sum_from_array_loop,
+};

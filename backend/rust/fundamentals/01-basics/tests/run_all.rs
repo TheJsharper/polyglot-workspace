@@ -25,3 +25,6 @@ mod tuples_test;
 
 #[path = "expressions/expressions_test.rs"]
 mod expressions_test;
+
+#[path = "control_flows/if_else_test.rs"]
+mod if_else_test;
