@@ -81,3 +81,7 @@ path="tests/functions/functions_test.rs"
 [[test]]
 name="methods_test"
 path="tests/functions/methods_test.rs"
+
+[[test]]
+name="closures_test"
+path="tests/functions/closures_test.rs"

@@ -35,3 +35,12 @@ mod loops_test;
 mod while_loops_test;
 #[path = "control_flows/for_loops_test.rs"]
 mod for_loops_test;
+#[path = "control_flows/match_expressions_test.rs"]
+mod match_expressions_test;
+
+#[path = "functions/functions_test.rs"]
+mod functions_test;
+#[path = "functions/methods_test.rs"]
+mod methods_test;
+#[path = "functions/closures_test.rs"]
+mod closures_test;
