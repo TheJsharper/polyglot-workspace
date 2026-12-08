@@ -66,3 +66,11 @@ pub fn get_mutable_counter_closure(count: &mut i32) -> impl FnMut() -> i32 + '_ 
         *count
     }
 }
+
+pub fn get_consuming_closure(value: Box<i32>) -> impl FnOnce() -> Box<i32> {
+    move || value
+}
+
+pub fn get_contains_closure(haystack: Vec<i32>) -> impl Fn(&i32) -> bool {
+    move |needle| haystack.contains(needle)
+}

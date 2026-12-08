@@ -85,3 +85,21 @@ fn test_get_mutable_counter_closure() {
 
     assert_eq!(count, 3);
 }
+
+#[test]
+fn test_get_consuming_closure() {
+    let consume = get_consuming_closure(Box::new(3));
+
+    let value = consume();
+
+    assert_eq!(*value, 3);
+}
+
+#[test]
+fn test_get_contains_closure() {
+    let contains = get_contains_closure(vec![1, 2, 3]);
+
+    assert!(contains(&1));
+    assert!(!contains(&4));
+    assert!(contains(&3));
+}

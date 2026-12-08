@@ -13,7 +13,7 @@ cargo test --package basics --test closures_capturing_test
 cargo test --package basics --test run_all
 ```
 
-The focused target runs 12 tests, and `run_all` includes the same suite.
+The focused target runs 14 tests, and `run_all` includes the same suite.
 
 ## Closure return syntax
 
@@ -112,6 +112,8 @@ Rust additionally tracks ownership, borrowing, and lifetimes at compile time.
 | `test_get_capturing_from_param_mut_count_ref_multi` | The copied snapshot is increased twice before capture. |
 | `test_get_capturing_from_param_mut_count_ref_multi_move` | The same transformed snapshot is captured directly by a final `move` expression. |
 | `test_get_mutable_counter_closure` | An `FnMut` closure increments a live mutable reference three times; the final outer value is `3`. |
+| `test_get_consuming_closure` | An `FnOnce` closure moves a captured `Box<i32>` out of itself and returns it. |
+| `test_get_contains_closure` | An `Fn` closure owns a captured `Vec<i32>` and can search it multiple times. |
 
 Several snapshot examples intentionally have similar code. Their purpose is to
 teach distinct spelling choices—local binding versus final expression,
@@ -135,7 +137,6 @@ introduce different runtime behavior.
 
 - The examples use one `String` and one integer reference; nested or concurrent
   mutable references are outside this lesson.
-- `FnOnce` is not demonstrated yet.
 - Thread-safe captures (`Send` and `Sync`) are not covered.
 - Capturing a zero or negative mutable counter is not different from
   incrementing a positive value, so only the zero-to-three transition is
@@ -143,9 +144,8 @@ introduce different runtime behavior.
 
 ## Verification checklist
 
-- [x] All 12 focused capturing-closure tests pass.
-- [x] Owned `String` and copied `i32` captures are demonstrated.
+- [x] All 14 focused capturing-closure tests pass.
+- [x] Owned `String`, `Box`, and `Vec` captures are demonstrated alongside copied `i32` values.
 - [x] Returning borrowed-snapshot and owned-closure patterns are compared.
-- [x] `FnMut`, mutable closure bindings, and borrowed lifetimes are covered.
+- [x] `FnMut`, `FnOnce`, mutable closure bindings, and borrowed lifetimes are covered.
 - [x] The test target is registered in `Cargo.toml` and `run_all.rs`.
-- [ ] Add `FnOnce` and consumption examples in a future tutorial section.
