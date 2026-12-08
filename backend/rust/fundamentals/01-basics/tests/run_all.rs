@@ -44,3 +44,5 @@ mod functions_test;
 mod methods_test;
 #[path = "functions/closures_test.rs"]
 mod closures_test;
+#[path = "functions/closures_capturing_test.rs"]
+mod closures_capturing_test;
