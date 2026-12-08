@@ -46,3 +46,5 @@ mod methods_test;
 mod closures_test;
 #[path = "functions/closures_capturing_test.rs"]
 mod closures_capturing_test;
+#[path = "functions/closures_capturing_as_input_parameters_test.rs"]
+mod closures_capturing_as_input_parameters_test;

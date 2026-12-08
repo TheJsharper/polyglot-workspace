@@ -90,3 +90,7 @@ path="tests/functions/closures_test.rs"
 [[test]]
 name="closures_capturing_test"
 path="tests/functions/closures_capturing_test.rs"
+
+[[test]]
+name="closures_capturing_as_input_parameters_test"
+path="tests/functions/closures_capturing_as_input_parameters_test.rs"
