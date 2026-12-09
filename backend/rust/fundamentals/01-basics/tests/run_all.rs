@@ -60,3 +60,5 @@ mod examples_in_std_test;
 mod searching_through_iterators_test;
 #[path = "functions/standard_iterator_methods_test.rs"]
 mod standard_iterator_methods_test;
+#[path = "functions/higher_order_functions_test.rs"]
+mod higher_order_functions_test;

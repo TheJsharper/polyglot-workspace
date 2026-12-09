@@ -9,6 +9,7 @@ pub mod closures_output_as_functions;
 pub mod examples_in_std;
 pub mod searching_through_iterators;
 pub mod standard_iterator_methods;
+pub mod higher_order_functions;
 
 pub use functions::*;
 pub use methods::*;
