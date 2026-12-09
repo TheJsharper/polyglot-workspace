@@ -102,3 +102,8 @@ path="tests/functions/closures_type_anonymity_test.rs"
 [[test]]
 name="closures_input_as_functions_test"
 path="tests/functions/closures_input_as_functions_test.rs"
+
+
+[[test]]
+name="closures_output_as_functions_test"
+path="tests/functions/closures_output_as_functions_test.rs"

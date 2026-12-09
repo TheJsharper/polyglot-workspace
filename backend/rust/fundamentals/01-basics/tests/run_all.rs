@@ -52,3 +52,5 @@ mod closures_capturing_as_input_parameters_test;
 mod closures_type_anonymity_test;
 #[path = "functions/closures_input_as_functions_test.rs"]
 mod closures_input_as_functions_test;
+#[path = "functions/closures_output_as_functions_test.rs"]
+mod closures_output_as_functions_test;
