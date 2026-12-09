@@ -54,3 +54,5 @@ mod closures_type_anonymity_test;
 mod closures_input_as_functions_test;
 #[path = "functions/closures_output_as_functions_test.rs"]
 mod closures_output_as_functions_test;
+#[path = "functions/examples_in_std_test.rs"]
+mod examples_in_std_test;

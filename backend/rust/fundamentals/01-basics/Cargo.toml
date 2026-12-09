@@ -107,3 +107,7 @@ path="tests/functions/closures_input_as_functions_test.rs"
 [[test]]
 name="closures_output_as_functions_test"
 path="tests/functions/closures_output_as_functions_test.rs"
+
+[[test]]
+name="examples_in_std_test"
+path="tests/functions/examples_in_std_test.rs"

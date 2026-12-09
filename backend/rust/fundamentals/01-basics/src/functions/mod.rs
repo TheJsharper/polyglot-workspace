@@ -6,6 +6,7 @@ pub mod closures_capturing_as_input_parameters;
 pub mod closures_type_anonymity;
 pub mod closures_input_as_functions;
 pub mod closures_output_as_functions;
+pub mod examples_in_std;
 
 pub use functions::*;
 pub use methods::*;
@@ -15,3 +16,4 @@ pub use closures_capturing_as_input_parameters::*;
 pub use closures_type_anonymity::*;
 pub use closures_input_as_functions::*;
 pub use closures_output_as_functions::*;
+pub use examples_in_std::*;
