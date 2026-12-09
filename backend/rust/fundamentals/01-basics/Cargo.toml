@@ -98,3 +98,7 @@ path="tests/functions/closures_capturing_as_input_parameters_test.rs"
 [[test]]
 name="closures_type_anonymity_test"
 path="tests/functions/closures_type_anonymity_test.rs"
+
+[[test]]
+name="closures_input_as_functions_test"
+path="tests/functions/closures_input_as_functions_test.rs"
