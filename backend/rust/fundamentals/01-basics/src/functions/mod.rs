@@ -7,6 +7,8 @@ pub mod closures_type_anonymity;
 pub mod closures_input_as_functions;
 pub mod closures_output_as_functions;
 pub mod examples_in_std;
+pub mod searching_through_iterators;
+pub mod standard_iterator_methods;
 
 pub use functions::*;
 pub use methods::*;
@@ -17,3 +19,5 @@ pub use closures_type_anonymity::*;
 pub use closures_input_as_functions::*;
 pub use closures_output_as_functions::*;
 pub use examples_in_std::*;
+pub use searching_through_iterators::*;
+pub use standard_iterator_methods::*;

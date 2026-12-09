@@ -56,3 +56,7 @@ mod closures_input_as_functions_test;
 mod closures_output_as_functions_test;
 #[path = "functions/examples_in_std_test.rs"]
 mod examples_in_std_test;
+#[path = "functions/searching_through_iterators_test.rs"]
+mod searching_through_iterators_test;
+#[path = "functions/standard_iterator_methods_test.rs"]
+mod standard_iterator_methods_test;
