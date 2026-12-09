@@ -5,6 +5,9 @@ edition = "2024"
 
 [dependencies]
 
+[features]
+nightly-iterator-methods = []
+
 [[test]]
 name ="tuples_test"
 path ="tests/tuples/tuples_test.rs"
