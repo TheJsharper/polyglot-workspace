@@ -26,10 +26,7 @@ fn test_call_twice_with_capturing_closure() {
 
     assert_eq!(
         results,
-        (
-            String::from("repeatable"),
-            String::from("repeatable")
-        )
+        (String::from("repeatable"), String::from("repeatable"))
     );
 }
 

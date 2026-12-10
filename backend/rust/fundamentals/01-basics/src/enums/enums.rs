@@ -1,4 +1,3 @@
-
 pub enum Color {
     Red,
     Green,
@@ -13,7 +12,7 @@ pub enum Direction {
 pub enum WebEvent {
     PageLoad,
     PageUnload,
-    Click{x: i32, y: i32},
+    Click { x: i32, y: i32 },
     KeyPress(char),
     Load,
     Resize,
@@ -44,7 +43,7 @@ pub fn print_web_event(event: &WebEvent) -> String {
     match event {
         WebEvent::PageLoad => "PageLoad".to_string(),
         WebEvent::PageUnload => "PageUnload".to_string(),
-        WebEvent::Click{x, y} => format!("Click at ({}, {})", x, y),
+        WebEvent::Click { x, y } => format!("Click at ({}, {})", x, y),
         WebEvent::KeyPress(c) => format!("KeyPress({})", c),
         WebEvent::Load => "Load".to_string(),
         WebEvent::Resize => "Resize".to_string(),

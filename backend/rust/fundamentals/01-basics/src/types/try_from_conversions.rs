@@ -78,4 +78,3 @@ pub fn try_into_even_number_from_i8(value: i8) -> Result<EvenNumber, ()> {
 pub fn try_into_even_number_from_u8(value: u8) -> Result<EvenNumber, ()> {
     EvenNumber::try_from(value as i32)
 }
-

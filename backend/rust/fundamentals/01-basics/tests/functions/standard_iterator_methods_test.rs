@@ -48,8 +48,14 @@ fn test_positioning_methods() {
 fn test_combining_methods() {
     assert_eq!(chain_example(&[1, 2], &[3, 4]), vec![1, 2, 3, 4]);
     assert_eq!(zip_example(&[1, 2], &[10, 20, 30]), vec![(1, 10), (2, 20)]);
-    assert_eq!(enumerate_example(&["a", "b"]), vec![(0, "a".into()), (1, "b".into())]);
-    assert_eq!(unzip_example(&[(1, "a".into()), (2, "b".into())]), (vec![1, 2], vec!["a".to_string(), "b".to_string()]));
+    assert_eq!(
+        enumerate_example(&["a", "b"]),
+        vec![(0, "a".into()), (1, "b".into())]
+    );
+    assert_eq!(
+        unzip_example(&[(1, "a".into()), (2, "b".into())]),
+        (vec![1, 2], vec!["a".to_string(), "b".to_string()])
+    );
 }
 
 #[test]
@@ -75,7 +81,10 @@ fn test_bounded_iteration_methods() {
 fn test_stateful_adapter_methods() {
     assert_eq!(scan_example(&[1, 2, 3]), vec![1, 3, 6]);
     assert_eq!(flat_map_example(&[1, 2]), vec![1, 10, 2, 20]);
-    assert_eq!(flatten_example(&[vec![1, 2], vec![], vec![3]]), vec![1, 2, 3]);
+    assert_eq!(
+        flatten_example(&[vec![1, 2], vec![], vec![3]]),
+        vec![1, 2, 3]
+    );
     assert_eq!(fuse_example(&[1, 2, 3]), vec![1, 2, 3]);
     assert_eq!(by_ref_example(&[1, 2, 3, 4]), (vec![1, 2], Some(3)));
 }
@@ -105,7 +114,10 @@ fn test_search_and_extrema_methods() {
     assert_eq!(rposition_example(&[1, 2, 1], 1), Some(2));
     assert_eq!(max_example(&[1, 5, 3]), Some(5));
     assert_eq!(min_example(&[1, 5, 3]), Some(1));
-    assert_eq!(max_by_key_example(&["a", "long", "mid"]), Some("long".into()));
+    assert_eq!(
+        max_by_key_example(&["a", "long", "mid"]),
+        Some("long".into())
+    );
     assert_eq!(max_by_example(&[-5, 2, 4]), Some(-5));
     assert_eq!(min_by_key_example(&["long", "a", "mid"]), Some("a".into()));
     assert_eq!(min_by_example(&[-5, 2, 4]), Some(2));
@@ -126,7 +138,10 @@ fn test_comparison_methods() {
     use std::cmp::Ordering;
 
     assert_eq!(cmp_example(&[1, 2], &[1, 3]), Ordering::Less);
-    assert_eq!(partial_cmp_example(&[1.0, 2.0], &[1.0, 3.0]), Some(Ordering::Less));
+    assert_eq!(
+        partial_cmp_example(&[1.0, 2.0], &[1.0, 3.0]),
+        Some(Ordering::Less)
+    );
     assert!(eq_example(&[1, 2], &[1, 2]));
     assert!(ne_example(&[1, 2], &[1, 3]));
     assert!(lt_example(&[1], &[2]));
@@ -164,6 +179,9 @@ fn test_nightly_only_iterator_methods() {
     assert_eq!(try_find_example(&[1, 2, 3], 2), Ok(Some(&2)));
     assert_eq!(array_chunks_example(&[1, 2, 3]), vec![[1, 2]]);
     assert_eq!(cmp_by_example(&[-1, 2], &[1, 3]), Ordering::Less);
-    assert_eq!(partial_cmp_by_example(&[-1.0, 2.0], &[1.0, 3.0]), Some(Ordering::Less));
+    assert_eq!(
+        partial_cmp_by_example(&[-1.0, 2.0], &[1.0, 3.0]),
+        Some(Ordering::Less)
+    );
     assert!(eq_by_example(&[-1, 2], &[1, -2]));
 }

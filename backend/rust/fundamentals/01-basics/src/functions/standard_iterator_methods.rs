@@ -71,10 +71,7 @@ pub fn chain_example(left: &[i32], right: &[i32]) -> Vec<i32> {
 }
 
 pub fn zip_example(left: &[i32], right: &[i32]) -> Vec<(i32, i32)> {
-    left.iter()
-        .copied()
-        .zip(right.iter().copied())
-        .collect()
+    left.iter().copied().zip(right.iter().copied()).collect()
 }
 
 #[cfg(feature = "nightly-iterator-methods")]
@@ -84,11 +81,7 @@ pub fn intersperse_example(values: &[i32], separator: i32) -> Vec<i32> {
 
 #[cfg(feature = "nightly-iterator-methods")]
 pub fn intersperse_with_example(values: &[i32]) -> Vec<i32> {
-    values
-        .iter()
-        .copied()
-        .intersperse_with(|| -1)
-        .collect()
+    values.iter().copied().intersperse_with(|| -1).collect()
 }
 
 pub fn map_example(values: &[i32]) -> Vec<i32> {
@@ -102,11 +95,18 @@ pub fn for_each_example(values: &[i32]) -> i32 {
 }
 
 pub fn filter_example(values: &[i32]) -> Vec<i32> {
-    values.iter().copied().filter(|value| value % 2 == 0).collect()
+    values
+        .iter()
+        .copied()
+        .filter(|value| value % 2 == 0)
+        .collect()
 }
 
 pub fn filter_map_example(values: &[&str]) -> Vec<i32> {
-    values.iter().filter_map(|value| value.parse().ok()).collect()
+    values
+        .iter()
+        .filter_map(|value| value.parse().ok())
+        .collect()
 }
 
 pub fn enumerate_example(values: &[&str]) -> Vec<(usize, String)> {
@@ -223,7 +223,11 @@ pub fn try_collect_example(values: &[&str]) -> Result<Vec<i32>, &'static str> {
 
 #[cfg(feature = "nightly-iterator-methods")]
 pub fn collect_into_example(values: &[i32], target: &mut Vec<i32>) -> Vec<i32> {
-    values.iter().copied().map(|value| value * 2).collect_into(target);
+    values
+        .iter()
+        .copied()
+        .map(|value| value * 2)
+        .collect_into(target);
     target.clone()
 }
 
@@ -238,7 +242,10 @@ pub fn partition_in_place_example(values: &mut [i32]) -> usize {
 
 #[cfg(feature = "nightly-iterator-methods")]
 pub fn is_partitioned_example(values: &[i32]) -> bool {
-    values.iter().copied().is_partitioned(|value| value % 2 == 0)
+    values
+        .iter()
+        .copied()
+        .is_partitioned(|value| value % 2 == 0)
 }
 
 pub fn try_fold_example(values: &[i32]) -> Result<i32, &'static str> {
@@ -276,9 +283,10 @@ pub fn reduce_example(values: &[i32]) -> Option<i32> {
 
 #[cfg(feature = "nightly-iterator-methods")]
 pub fn try_reduce_example(values: &[i32]) -> Result<Option<i32>, &'static str> {
-    values.iter().copied().try_reduce(|left, right| {
-        left.checked_add(right).ok_or("integer overflow")
-    })
+    values
+        .iter()
+        .copied()
+        .try_reduce(|left, right| left.checked_add(right).ok_or("integer overflow"))
 }
 
 pub fn all_example(values: &[i32]) -> bool {
@@ -313,7 +321,10 @@ pub fn min_example(values: &[i32]) -> Option<i32> {
 }
 
 pub fn max_by_key_example(words: &[&str]) -> Option<String> {
-    words.iter().max_by_key(|word| word.len()).map(ToString::to_string)
+    words
+        .iter()
+        .max_by_key(|word| word.len())
+        .map(ToString::to_string)
 }
 
 pub fn max_by_example(values: &[i32]) -> Option<i32> {
@@ -324,7 +335,10 @@ pub fn max_by_example(values: &[i32]) -> Option<i32> {
 }
 
 pub fn min_by_key_example(words: &[&str]) -> Option<String> {
-    words.iter().min_by_key(|word| word.len()).map(ToString::to_string)
+    words
+        .iter()
+        .min_by_key(|word| word.len())
+        .map(ToString::to_string)
 }
 
 pub fn min_by_example(values: &[i32]) -> Option<i32> {
@@ -351,7 +365,12 @@ pub fn cloned_example(values: &[String]) -> Vec<String> {
 }
 
 pub fn cycle_example(values: &[i32]) -> Vec<i32> {
-    values.iter().copied().cycle().take(values.len() * 2).collect()
+    values
+        .iter()
+        .copied()
+        .cycle()
+        .take(values.len() * 2)
+        .collect()
 }
 
 #[cfg(feature = "nightly-iterator-methods")]
@@ -393,7 +412,8 @@ pub fn eq_example(left: &[i32], right: &[i32]) -> bool {
 
 #[cfg(feature = "nightly-iterator-methods")]
 pub fn eq_by_example(left: &[i32], right: &[i32]) -> bool {
-    left.iter().eq_by(right, |left, right| left.abs() == right.abs())
+    left.iter()
+        .eq_by(right, |left, right| left.abs() == right.abs())
 }
 
 pub fn ne_example(left: &[i32], right: &[i32]) -> bool {
@@ -421,7 +441,9 @@ pub fn is_sorted_example(values: &[i32]) -> bool {
 }
 
 pub fn is_sorted_by_example(values: &[i32]) -> bool {
-    values.iter().is_sorted_by(|left, right| left.abs() <= right.abs())
+    values
+        .iter()
+        .is_sorted_by(|left, right| left.abs() <= right.abs())
 }
 
 pub fn is_sorted_by_key_example(words: &[&str]) -> bool {

@@ -60,21 +60,39 @@ fn test_find_position_from_iter() {
 #[test]
 fn test_find_map_from_array() {
     let arr = [1, 2, 3, 4, 5];
-    assert_eq!(find_map_from_array(&arr, |&x| if x == 3 { Some(x) } else { None }), Some(3));
-    assert_eq!(find_map_from_array(&arr, |&x| if x == 6 { Some(x) } else { None }), None);
+    assert_eq!(
+        find_map_from_array(&arr, |&x| if x == 3 { Some(x) } else { None }),
+        Some(3)
+    );
+    assert_eq!(
+        find_map_from_array(&arr, |&x| if x == 6 { Some(x) } else { None }),
+        None
+    );
 }
 
 #[test]
 fn test_find_map_from_slice() {
     let slice: &[i32] = &[1, 2, 3, 4, 5];
-    assert_eq!(find_map_from_slice(slice, |&x| if x == 3 { Some(x) } else { None }), Some(3));
-    assert_eq!(find_map_from_slice(slice, |&x| if x == 6 { Some(x) } else { None }), None);
+    assert_eq!(
+        find_map_from_slice(slice, |&x| if x == 3 { Some(x) } else { None }),
+        Some(3)
+    );
+    assert_eq!(
+        find_map_from_slice(slice, |&x| if x == 6 { Some(x) } else { None }),
+        None
+    );
 }
 
 #[test]
 fn test_find_map_from_iter() {
     let iter = vec![1, 2, 3, 4, 5].into_iter();
-    assert_eq!(find_map_from_iter(iter, |x| if x == 3 { Some(x) } else { None }), Some(3));
+    assert_eq!(
+        find_map_from_iter(iter, |x| if x == 3 { Some(x) } else { None }),
+        Some(3)
+    );
     let iter = vec![1, 2, 3, 4, 5].into_iter();
-    assert_eq!(find_map_from_iter(iter, |x| if x == 6 { Some(x) } else { None }), None);
+    assert_eq!(
+        find_map_from_iter(iter, |x| if x == 6 { Some(x) } else { None }),
+        None
+    );
 }

@@ -38,7 +38,10 @@ fn test_print_rectangle() {
     let bottom_right = create_point(3, 4);
     let rectangle = create_rectangle(top_left, bottom_right);
     let rectangle_str = print_rectangle(&rectangle);
-    assert_eq!(rectangle_str, "Rectangle { top_left: Point { x: 1, y: 2 }, bottom_right: Point { x: 3, y: 4 } }");
+    assert_eq!(
+        rectangle_str,
+        "Rectangle { top_left: Point { x: 1, y: 2 }, bottom_right: Point { x: 3, y: 4 } }"
+    );
 }
 
 #[test]
@@ -60,7 +63,7 @@ fn test_print_person() {
     let person = create_person("Alice".to_string(), 30);
     let person_str = print_person(&person);
     assert_eq!(person_str, "Person { name: Alice, age: 30 }");
-} 
+}
 #[test]
 fn test_rect_area() {
     let top_left = create_point(1, 2);
@@ -96,5 +99,8 @@ fn test_square_print() {
     let size = 3.0;
     let rectangle = square(top_left, size);
     let rectangle_str = print_rectangle(&rectangle);
-    assert_eq!(rectangle_str, "Rectangle { top_left: Point { x: 1, y: 2 }, bottom_right: Point { x: 4, y: 5 } }");
+    assert_eq!(
+        rectangle_str,
+        "Rectangle { top_left: Point { x: 1, y: 2 }, bottom_right: Point { x: 4, y: 5 } }"
+    );
 }

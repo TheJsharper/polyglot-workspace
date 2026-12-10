@@ -3,13 +3,11 @@ pub struct Number {
     pub value: i32,
 }
 
-
 impl From<i32> for Number {
     fn from(value: i32) -> Self {
         Number { value }
     }
 }
-
 
 pub fn get_number_from_i32(value: i32) -> Number {
     Number::from(value)

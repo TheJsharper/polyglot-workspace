@@ -69,5 +69,3 @@ pub fn square(top_left: Point, size: f32) -> Rectangle {
         },
     }
 }
-
-

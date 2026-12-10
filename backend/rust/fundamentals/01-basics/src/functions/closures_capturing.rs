@@ -53,9 +53,7 @@ pub fn get_capturing_from_param_mut_count_ref_multi(count: &mut i32) -> impl Fn(
     closure
 }
 
-pub fn get_capturing_from_param_mut_count_ref_multi_move(
-    count: &mut i32,
-) -> impl Fn() -> String {
+pub fn get_capturing_from_param_mut_count_ref_multi_move(count: &mut i32) -> impl Fn() -> String {
     let count: i32 = *count + 2;
     move || format!("{}", count)
 }

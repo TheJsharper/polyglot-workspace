@@ -32,9 +32,7 @@ pub fn block_expression() -> u32 {
 pub fn semicolon_block_expression() -> impl Fn() -> i32 {
     let x: u32 = 5u32;
 
-    let z = {
-        2 * x
-    };
+    let z = { 2 * x };
 
     move || z as i32
 }

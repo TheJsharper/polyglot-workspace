@@ -37,10 +37,7 @@ pub fn count_matching<F>(values: &[i32], predicate: F) -> usize
 where
     F: Fn(i32) -> bool,
 {
-    values
-        .iter()
-        .filter(|value| predicate(**value))
-        .count()
+    values.iter().filter(|value| predicate(**value)).count()
 }
 
 pub fn apply_three_times<F>(initial_value: i32, mut f: F) -> i32

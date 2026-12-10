@@ -18,7 +18,10 @@ fn test_print_direction() {
 fn test_print_web_event() {
     assert_eq!(print_web_event(&WebEvent::PageLoad), "PageLoad");
     assert_eq!(print_web_event(&WebEvent::PageUnload), "PageUnload");
-    assert_eq!(print_web_event(&WebEvent::Click{x: 10, y: 20}), "Click at (10, 20)");
+    assert_eq!(
+        print_web_event(&WebEvent::Click { x: 10, y: 20 }),
+        "Click at (10, 20)"
+    );
     assert_eq!(print_web_event(&WebEvent::KeyPress('a')), "KeyPress(a)");
     assert_eq!(print_web_event(&WebEvent::Load), "Load");
     assert_eq!(print_web_event(&WebEvent::Resize), "Resize");
@@ -29,7 +32,10 @@ fn test_print_web_event_page_unload() {
 }
 #[test]
 fn test_print_web_event_click() {
-    assert_eq!(print_web_event(&WebEvent::Click{x: 10, y: 20}), "Click at (10, 20)");
+    assert_eq!(
+        print_web_event(&WebEvent::Click { x: 10, y: 20 }),
+        "Click at (10, 20)"
+    );
 }
 #[test]
 fn test_print_web_event_key_press() {
@@ -49,7 +55,10 @@ fn test_print_web_event_page_load() {
 }
 #[test]
 fn test_print_web_event_click_with_different_coordinates() {
-    assert_eq!(print_web_event(&WebEvent::Click{x: 5, y: 15}), "Click at (5, 15)");
+    assert_eq!(
+        print_web_event(&WebEvent::Click { x: 5, y: 15 }),
+        "Click at (5, 15)"
+    );
 }
 #[test]
 fn test_print_web_event_key_press_with_different_character() {
@@ -63,8 +72,14 @@ fn test_print_operation() {
 }
 #[test]
 fn test_print_very_verbose_enum() {
-    assert_eq!(print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Add), "Add");
-    assert_eq!(print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Subtract), "Subtract");
+    assert_eq!(
+        print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Add),
+        "Add"
+    );
+    assert_eq!(
+        print_very_verbose_enum(&VeryVerboseEnumOfThingsToDoWithNumbers::Subtract),
+        "Subtract"
+    );
 }
 #[test]
 fn test_print_operations() {
