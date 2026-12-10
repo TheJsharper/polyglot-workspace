@@ -10,6 +10,7 @@ pub mod examples_in_std;
 pub mod searching_through_iterators;
 pub mod standard_iterator_methods;
 pub mod higher_order_functions;
+pub mod diverging_functions;
 
 pub use functions::*;
 pub use methods::*;
@@ -22,3 +23,5 @@ pub use closures_output_as_functions::*;
 pub use examples_in_std::*;
 pub use searching_through_iterators::*;
 pub use standard_iterator_methods::*;
+pub use higher_order_functions::*;
+pub use diverging_functions::*;

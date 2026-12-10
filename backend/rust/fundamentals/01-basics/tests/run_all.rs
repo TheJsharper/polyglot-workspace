@@ -62,3 +62,5 @@ mod searching_through_iterators_test;
 mod standard_iterator_methods_test;
 #[path = "functions/higher_order_functions_test.rs"]
 mod higher_order_functions_test;
+#[path = "functions/diverging_functions_test.rs"]
+mod diverging_functions_test;

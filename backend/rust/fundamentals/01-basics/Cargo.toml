@@ -126,3 +126,7 @@ path="tests/functions/standard_iterator_methods_test.rs"
 [[test]]
 name="higher_order_functions_test"
 path="tests/functions/higher_order_functions_test.rs"
+
+[[test]]
+name="diverging_functions_test"
+path="tests/functions/diverging_functions_test.rs"
