@@ -64,3 +64,5 @@ mod standard_iterator_methods_test;
 mod higher_order_functions_test;
 #[path = "functions/diverging_functions_test.rs"]
 mod diverging_functions_test;
+#[path = "modules/using_modules_simple_file_test.rs"]
+mod using_modules_simple_file_test;

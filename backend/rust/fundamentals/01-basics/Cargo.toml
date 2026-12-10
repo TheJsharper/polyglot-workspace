@@ -130,3 +130,8 @@ path="tests/functions/higher_order_functions_test.rs"
 [[test]]
 name="diverging_functions_test"
 path="tests/functions/diverging_functions_test.rs"
+
+
+[[test]]
+name="using_modules_simple_file_test"
+path="tests/modules/using_modules_simple_file_test.rs"

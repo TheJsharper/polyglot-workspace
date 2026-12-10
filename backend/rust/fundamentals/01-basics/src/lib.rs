@@ -21,6 +21,7 @@ pub mod control_flows;
 pub mod enums;
 pub mod expressions;
 pub mod functions;
+pub mod modules;
 pub mod structures;
 pub mod tuples;
 pub mod types;
