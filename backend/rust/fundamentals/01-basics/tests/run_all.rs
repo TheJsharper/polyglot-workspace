@@ -66,3 +66,12 @@ mod higher_order_functions_test;
 mod diverging_functions_test;
 #[path = "modules/using_modules_simple_file_test.rs"]
 mod using_modules_simple_file_test;
+
+#[path = "modules/struct_visibility_test.rs"]
+mod struct_visibility_test;
+
+#[path = "modules/use_declaration_test.rs"]
+mod use_declaration_test;
+
+#[path = "modules/super_and_self_test.rs"]
+mod super_and_self_test;
