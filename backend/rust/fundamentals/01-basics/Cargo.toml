@@ -139,3 +139,7 @@ path="tests/modules/using_modules_simple_file_test.rs"
 [[test]]
 name="struct_visibility_test"
 path="tests/modules/struct_visibility_test.rs"
+
+[[test]]
+name="use_declaration_test"
+path="tests/modules/use_declaration_test.rs"
