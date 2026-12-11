@@ -147,3 +147,7 @@ path="tests/modules/use_declaration_test.rs"
 [[test]]
 name="super_and_self_test"
 path="tests/modules/super_and_self_test.rs"
+
+[[test]]
+name="hierarchy_accessible_test"
+path="tests/modules/hierarchy_accessible_test.rs"

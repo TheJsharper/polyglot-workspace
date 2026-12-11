@@ -75,3 +75,6 @@ mod use_declaration_test;
 
 #[path = "modules/super_and_self_test.rs"]
 mod super_and_self_test;
+
+#[path = "modules/hierarchy_accessible_test.rs"]
+mod hierarchy_accessible_test;
